@@ -1,0 +1,10 @@
+{
+  "name": "otrujjah-client",
+  "version": "1.0.0",
+  "description": "Otrujjah Client - متجر العطور الفاخرة",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Static site - no build needed'"
+  }
+}
+
